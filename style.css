@@ -1,0 +1,396 @@
+/* Reset & Body */
+*,
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: 'Press Start 2P', cursive;
+  background-color: #0f0f0f;
+  color: #00ff88;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  transition: opacity 0.8s ease;
+}
+
+/* Background pixel art */
+.body-home {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("https://i.pinimg.com/originals/02/01/1e/02011ec8554277b8c70bf22fb192123c.gif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+/* Start Button */
+.start-btn {
+  width: 80%;
+  max-width: 300px;
+  padding: 12px 0;
+  margin: 10px auto;
+  font-size: 14px;
+  background-color: #e63946;
+  color: white;
+  border: 4px solid white;
+  box-shadow: 4px 4px 0 #000;
+  cursor: pointer;
+  animation: blink 1.5s infinite;
+  transition: all 0.1s ease;
+}
+
+.start-btn:hover {
+  background-color: #ff4d6d;
+}
+
+.start-btn:active {
+  box-shadow: none;
+  transform: translate(4px, 4px);
+}
+
+/* Menu Box */
+.menu {
+  margin-top: 40px;
+  color: #00ff88;
+  font-size: 14px;
+}
+
+.menu h2 {
+  font-weight: normal;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.menu-btn {
+  background-color: #1d2b53;
+  color: #00ff88;
+  border: 3px solid white;
+  cursor: pointer;
+  padding: 15px 30px;
+  margin: 15px auto;
+  max-width: 300px;
+  display: block;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 12px;
+  box-shadow: 3px 3px 0 #000;
+  transition: all 0.1s ease;
+  text-transform: uppercase;
+}
+
+.menu-btn:hover {
+  background-color: #ff4d6d;
+  color: white;
+}
+
+.menu-btn:active {
+  box-shadow: none;
+  transform: translate(3px, 3px);
+}
+
+/* Hidden class */
+.hidden {
+  display: none !important;
+}
+
+/* Retro Table */
+.retro-table {
+  border-collapse: collapse;
+  border: 4px solid #00ff88;
+  background-color: black;
+  width: 320px;
+  box-shadow: 4px 4px 0 #000;
+  margin: 0 auto;
+}
+
+.retro-table th {
+  border-bottom: 4px solid #00ff88;
+  padding: 16px;
+  font-size: 16px;
+  text-transform: uppercase;
+  color: #00ff88;
+  background-color: #111;
+  letter-spacing: 1px;
+}
+
+.retro-table td {
+  border-bottom: 4px solid #00ff88;
+  padding: 10px 16px;
+  vertical-align: middle;
+  color: #00ff88;
+}
+
+/* Label style */
+.retro-table label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+/* Inputs style */
+.retro-table input {
+  width: 100%;
+  padding: 10px 8px;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 12px;
+  background-color: black;
+  color: #00ff88;
+  border: 3px solid #00ff88;
+  outline: none;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.retro-table input::placeholder {
+  color: #004400;
+}
+
+.retro-table input:focus {
+  background-color: #002200;
+  color: #aaffaa;
+  border-color: #aaffaa;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  background-color: black;
+  border: 4px solid white;
+  padding: 20px 30px;
+  color: #00ff88;
+  text-align: center;
+  box-shadow: 4px 4px 0 #000;
+  transition: transform 0.3s ease;
+  z-index: 100;
+  max-width: 90vw;
+  word-break: break-word;
+}
+
+.modal.show {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.modal.success {
+  border-color: #00ff88;
+  color: #00ff88;
+}
+
+.modal.error {
+  border-color: #ff4d6d;
+  color: #ff4d6d;
+}
+
+/* Animation blink */
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0.4; }
+  100% { opacity: 1; }
+}
+
+/* Kalkulator modal */
+#calcModal {
+  width: 360px;
+  max-width: 90vw;
+  padding: 20px;
+  background-color: black;
+  border: 4px solid #00ff88;
+  box-shadow: 4px 4px 0 #000;
+}
+
+/* Judul kalkulator */
+#calcModal h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #00ff88;
+  font-size: 14px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* Display kalkulator */
+#calcDisplay {
+  width: 100%;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 18px;
+  background-color: black;
+  color: #00ff88;
+  border: 3px solid #00ff88;
+  padding: 10px;
+  text-align: right;
+  box-sizing: border-box;
+  margin-bottom: 12px;
+  user-select: none;
+}
+
+/* Grid tombol kalkulator */
+.calc-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px; /* jarak antar tombol */
+}
+
+/* Tombol angka dan operator */
+.calc-btn {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 16px;
+  padding: 15px 0;
+  text-align: center;
+  background-color: #111;
+  color: #00ff88;
+  border: 3px solid #00ff88;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s ease;
+  min-width: 60px;  /* tombol lebih seragam */
+  min-height: 50px;
+  box-sizing: border-box;
+}
+
+/* Operator tombol */
+.calc-btn.operator {
+  background-color: #1d2b53;
+}
+
+/* Tombol = */
+.calc-btn.equal {
+  background-color: #00ff88;
+  color: black;
+}
+
+/* Tombol C (clear) */
+.calc-btn.clear {
+  background-color: #ff4d6d;
+  color: white;
+}
+
+/* Hover effect */
+.calc-btn:hover {
+  background-color: #00ff88;
+  color: black;
+}
+.calc-btn.operator:hover {
+  background-color: #ff4d6d;
+  color: white;
+}
+.calc-btn.equal:hover {
+  background-color: #ff4d6d;
+  color: white;
+}
+.calc-btn.clear:hover {
+  background-color: #00ff88;
+  color: black;
+}
+
+
+.menu-home {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.option img {
+  width: 80px;
+  height: 80px;
+  border: 3px solid #00ff88;
+  padding: 10px;
+  box-shadow: 4px 4px 0 #000;
+  background-color: black;
+}
+
+.option p {
+  margin-top: 10px;
+  color: #00ff88;
+  font-size: 12px;
+  font-family: 'Press Start 2P', cursive;
+  text-align: center;
+}
+
+.option:hover {
+  transform: scale(1.1);
+}
+
+.logout-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  padding: 10px 0;
+  background-color: #ff4d6d;
+  color: white;
+  border: 4px solid white;
+  box-shadow: 4px 4px 0 #000;
+  font-family: 'Press Start 2P', cursive;
+  cursor: pointer;
+  z-index: 100;
+}
+
+.logout-btn:hover {
+  background-color: #e63946;
+}
+.logout-btn:active {
+  box-shadow: none;
+  transform: translate(-50%, 4px); /* sedikit ditekan */
+}
+
+#chatBox p { margin:4px 0; font-size:12px; }
+#chatInput { width:80%; max-width:250px; margin:0 auto 10px auto; padding:8px; text-align:center; background:black; color:#00ff88; border:3px solid white; }
+
+.prank-btn {
+  padding: 15px 30px;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 14px;
+  color:#00ff88;
+  background:black;
+  border:3px solid #00ff88;
+  margin:10px;
+  cursor:pointer;
+  transition: all 0.2s ease;
+}
+
+.prank-btn:hover {
+  background:#00ff88;
+  color:black;
+}
+
+.hidden { display:none; }
+
+#yesBtn.expand {
+  animation: expandBtn 2s forwards;
+}
+
+@keyframes expandBtn {
+  0% { transform: scale(1); }
+  100% { transform: scale(20); } /* besar hingga menutup layar */
+}
+
+.start-btn, .menu-btn, input {
+  width: 80%;       /* 80% dari lebar layar */
+  max-width: 300px; /* tapi tidak lebih dari 300px */
+  padding: 12px 0;
+  box-sizing: border-box;
+}
+

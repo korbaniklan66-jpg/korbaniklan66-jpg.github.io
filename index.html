@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Retro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="body-home">
+
+  <!-- BACKGROUND -->
+  <div class="body-home"></div>
+
+  
+
+  <!-- START BUTTON -->
+  <button id="startBtn" class="start-btn">START</button>
+
+  <!-- MENU LOGIN/REGISTER -->
+  <div id="menuBox" class="menu hidden">
+    
+    <h2>SELECT OPTION</h2>
+    <button id="loginBtn" class="menu-btn">LOGIN</button>
+    <button id="registerBtn" class="menu-btn">BUAT AKUN</button>
+  </div>
+
+  <!-- FORM LOGIN/REGISTER TABLE -->
+  <form id="formBox" class="form-box hidden" autocomplete="off" onsubmit="return false;">
+    <table class="retro-table">
+      <thead>
+        <tr>
+          <th colspan="2" id="formTitle">LOGIN</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><label for="usernameInput">USERNAME</label></td>
+          <td><input type="text" id="usernameInput" placeholder="USERNAME" required autocomplete="off" /></td>
+        </tr>
+        <tr>
+          <td><label for="passwordInput">PASSWORD</label></td>
+          <td><input type="password" id="passwordInput" placeholder="PASSWORD" required autocomplete="off" /></td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button id="enterBtn" class="menu-btn">ENTER</button>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <button id="backBtn" type="button" class="menu-btn">KEMBALI</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </form>
+<!-- PRANK SCENE UNTUK USER CONFEST -->
+<div id="prankScene" class="hidden">
+  <h2 style="color:#00ff88; font-family:'Press Start 2P'; text-align:center;">
+    kamu mau gak jadi pacarku?
+  </h2>
+  <div style="text-align:center; margin-top:20px;">
+    <button id="yesBtn" class="prank-btn">IYA</button>
+    <button id="noBtn" class="prank-btn">TIDAK</button>
+  </div>
+       
+</div>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal hidden">
+    <p id="modalText"></p>
+    <button id="closeModal" class="menu-btn">OK</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

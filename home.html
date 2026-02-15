@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Retro Menu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="body-home">
+
+  <div class="body-home"></div>
+  <h1>WELCOME!</h1>
+  <p>Pilih opsi:</p>
+  
+
+ <div class="menu-home">
+  <div class="option" id="calcOption">
+    <img src="https://img.icons8.com/arcade/64/00ff88/calculator.png" alt="Kalkulator" />
+    <p>Kalkulator</p>
+  </div>
+  <div class="option" id="aiOption">
+    <img src="https://img.icons8.com/arcade/64/00ff88/robot.png" alt="AI Chat" />
+    <p>OFFLINE AI</p>
+  </div>
+</div>
+
+<!-- AI Chat modal -->
+<div id="aiModal" class="modal hidden">
+  <h2>Retro AI Chat</h2>
+  <div id="chatBox" style="background:black; color:#00ff88; height:200px; overflow-y:auto; border:3px solid white; padding:10px; margin-bottom:10px; text-align:left;"></div>
+  <input type="text" id="chatInput" placeholder="Ketik pesan..." />
+  <button id="sendChat" class="menu-btn">KIRIM</button>
+  <button id="closeAI" class="menu-btn">TUTUP</button>
+</div>
+
+
+
+
+<!-- Tombol Logout tetap di bawah -->
+<button id="logoutOption" class="menu-btn logout-btn">LOGOUT</button>
+
+
+  <!-- Modal Kalkulator -->
+  <div id="calcModal" class="modal hidden">
+    <h2>Kalkulator</h2>
+    <input type="text" id="calcDisplay" readonly placeholder="0" />
+    <div class="calc-buttons">
+      <button class="calc-btn">7</button>
+      <button class="calc-btn">8</button>
+      <button class="calc-btn">9</button>
+      <button class="calc-btn operator">/</button>
+      <button class="calc-btn">4</button>
+      <button class="calc-btn">5</button>
+      <button class="calc-btn">6</button>
+      <button class="calc-btn operator">*</button>
+      <button class="calc-btn">1</button>
+      <button class="calc-btn">2</button>
+      <button class="calc-btn">3</button>
+      <button class="calc-btn operator">-</button>
+      <button class="calc-btn">0</button>
+      <button class="calc-btn clear">C</button>
+      <button class="calc-btn equal">=</button>
+      <button class="calc-btn operator">+</button>
+    </div>
+    <button id="closeCalc" class="menu-btn">TUTUP</button>
+  </div>
+
+  
+
+  <script src="home.js"></script>
+</body>
+</html>
